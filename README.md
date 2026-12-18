@@ -26,7 +26,7 @@ Most of my day-to-day work lives in **private GitLab** repositories, so the heat
 **GitLab** (2361 contributions in the last year)  
 ![GitLab activity heatmap](./gitlab-activity.svg)
 
-**GitHub** (1193 contributions in the last year)  
+**GitHub** (317 contributions in the last year)  
 ![GitHub commits heatmap](./github-stats.svg)
 
 ## Connect
