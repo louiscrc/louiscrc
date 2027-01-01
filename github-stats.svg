@@ -3,8 +3,7 @@
 
   <!-- Month labels (timeline above heatmap) -->
   <g transform="translate(50, 20)">
-    <text x="5.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Dec '25</text>
-    <text x="5.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Jan</text>
+    <text x="5.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Jan '26</text>
     <text x="57.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Feb</text>
     <text x="109.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Mar</text>
     <text x="174.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Apr</text>
@@ -15,13 +14,13 @@
     <text x="460.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Sep</text>
     <text x="512.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Oct</text>
     <text x="564.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Nov</text>
-    <text x="629.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Dec '26</text>
+    <text x="629.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Dec</text>
+    <text x="681.0" y="14" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">Jan '27</text>
   </g>
   <g transform="translate(50, 38)">
     <text x="-25" y="10" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="9">Mon</text>
     <text x="-25" y="36" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="9">Wed</text>
     <text x="-25" y="62" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="9">Fri</text>
-    <rect x="0" y="26" width="10" height="10" fill="#161b22" rx="2"><title>2025-12-31: 0 commits</title></rect>
     <rect x="0" y="39" width="10" height="10" fill="#161b22" rx="2"><title>2026-01-01: 0 commits</title></rect>
     <rect x="0" y="52" width="10" height="10" fill="#161b22" rx="2"><title>2026-01-02: 0 commits</title></rect>
     <rect x="0" y="65" width="10" height="10" fill="#161b22" rx="2"><title>2026-01-03: 0 commits</title></rect>
@@ -387,6 +386,7 @@
     <rect x="676" y="13" width="10" height="10" fill="#161b22" rx="2"><title>2026-12-29: 0 commits</title></rect>
     <rect x="676" y="26" width="10" height="10" fill="#161b22" rx="2"><title>2026-12-30: 0 commits</title></rect>
     <rect x="676" y="39" width="10" height="10" fill="#161b22" rx="2"><title>2026-12-31: 0 commits</title></rect>
+    <rect x="676" y="52" width="10" height="10" fill="#161b22" rx="2"><title>2027-01-01: 0 commits</title></rect>
   </g>
 
   <!-- Intensity scale -->
